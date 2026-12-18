@@ -1,13 +1,12 @@
 # FixHub Desktop
 
-<p align="center">
-  <img src="assets/icon.png" width="144" alt="FixHub Desktop icon">
-</p>
+
+Hey you! Yes, you! With the open mouth and confused look on your face, jaw slack. Did you mortgage your house to buy an iFixit soldering iron? Oh, you bought the entire kit. Look at Mr. Fancy Pants over here racking up the debt! Are you tired of carrying around that giant fancy battery pack so you can change the temperature on your soldering iron? Me too! I have just the tool for you!
 
 FixHub Desktop is an independent, native macOS utility for monitoring and configuring an iFixit FixHub Smart Soldering Iron over USB. It operates locally without a browser, cloud service, account, telemetry, or third-party runtime dependencies.
 
 > [!IMPORTANT]
-> This is an independent project. It is not affiliated with, endorsed by, or supported by iFixit. FixHub and iFixit are trademarks of their respective owner.
+> This is an independent project developed by some dingus with a clanker and outdated coding skills. It is not affiliated with, endorsed by, or supported by iFixit. FixHub and iFixit are trademarks of their respective owner.
 
 <!-- Optional badges. Replace OWNER and REPOSITORY after publishing. -->
 <!--
